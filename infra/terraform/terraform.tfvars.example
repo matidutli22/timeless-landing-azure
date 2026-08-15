@@ -1,0 +1,6 @@
+# Copy to terraform.tfvars and adjust. terraform.tfvars is gitignored.
+app_name                 = "timeless-landing"
+location                 = "westeurope"
+environment              = "prod"
+custom_domain            = ""     # e.g. "www.timelessai.pro" once DNS is ready
+enable_availability_test = false
