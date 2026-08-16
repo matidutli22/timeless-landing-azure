@@ -1,7 +1,7 @@
 using './main.bicep'
 
 param appName = 'timeless-landing'
-param location = 'switzerlandnorth'
+param location = 'northeurope'
 param environment = 'prod'
 
 // Set to your domain once DNS is configured, e.g. 'www.timelessai.pro'.
