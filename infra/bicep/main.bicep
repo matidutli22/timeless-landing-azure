@@ -22,7 +22,7 @@ param appName string = 'timeless-landing'
 param location string = 'westeurope'
 
 @description('Region for Application Insights / Log Analytics (any region).')
-param monitoringLocation string = resourceGroup().location
+param monitoringLocation string = 'eastus'
 
 @description('Optional custom domain (e.g. www.timelessai.pro). Leave empty to skip.')
 param customDomain string = ''
