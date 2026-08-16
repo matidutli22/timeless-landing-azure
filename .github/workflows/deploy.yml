@@ -23,7 +23,7 @@ concurrency:
 
 env:
   RESOURCE_GROUP: rg-timeless-landing-prod
-  LOCATION: northeurope
+  LOCATION: eastus2
 
 jobs:
   validate:
